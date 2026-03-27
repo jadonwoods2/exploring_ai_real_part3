@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIOETHICAL PROTOCOL: AI RISKS</title>
+    <style>
+        /* Base Presentation Styles */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .slide-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            box-sizing: border-box;
+            padding: 2rem;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        /* Presentation Controls */
+        .controls {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 100;
+        }
+
+        button {
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid #fff;
+            color: #fff;
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        /* --- PART 1: SURVIVAL HORROR VIBE (RESIDENT EVIL) --- */
+        .re-vibe {
+            background-color: #050805;
+            color: #d32f2f;
+            font-family: 'Courier New', Courier, monospace;
+            background-image: 
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 255, 0, 0.05) 2px, rgba(0, 255, 0, 0.05) 4px),
+                radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+            text-shadow: 0 0 5px rgba(211, 47, 47, 0.7);
+        }
+
+        .re-vibe h1, .re-vibe h2 {
+            border-bottom: 2px solid #d32f2f;
+            padding-bottom: 10px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+        .re-vibe .status {
+            color: #4caf50;
+            font-weight: bold;
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px dashed #4caf50;
+            background: rgba(76, 175, 80, 0.1);
+        }
+
+        .re-vibe img {
+            border: 3px solid #d32f2f;
+            filter: grayscale(100%) contrast(150%) brightness(70%);
+            margin: 20px 0;
+            max-width: 600px;
+            box-shadow: 0 0 20px rgba(211, 47, 47, 0.4);
+        }
+
+        /* --- PART 2: HOMEMADE/LOW EFFORT VIBE --- */
+        .homemade-vibe {
+            background-color: #ffff00;
+            color: #0000ff;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+            background-image: radial-gradient(#ff00ff 10%, transparent 10%);
+            background-size: 20px 20px;
+        }
+
+        .homemade-vibe h1, .homemade-vibe h2 {
+            font-size: 3rem;
+            text-decoration: underline;
+            text-transform: uppercase;
+        }
+
+        .homemade-vibe p {
+            font-size: 1.5rem;
+            background-color: #ffffff;
+            border: 5px solid #ff0000;
+            padding: 20px;
+            transform: rotate(-2deg);
+            max-width: 800px;
+        }
+
+        .homemade-vibe img {
+            border: 10px dashed #00ff00;
+            margin: 20px 0;
+            transform: rotate(3deg);
+            max-width: 500px;
+        }
+        
+        .homemade-2 {
+            background-color: #00ffcc;
+            background-image: none;
+        }
+        
+        .homemade-2 p {
+            transform: rotate(2deg);
+            border-color: #ff00ff;
+        }
+
+        /* Biohazard Watermark */
+        .watermark {
+            position: absolute;
+            font-size: 20rem;
+            color: rgba(211, 47, 47, 0.05);
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        .content { z-index: 10; }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container" id="slider">
+
+        <div class="slide re-vibe active">
+            <div class="watermark">☣️</div>
+            <div class="content">
+                <h2>SLIDE 1: ALGORITHMIC CONTAINMENT BREACH</h2>
+                <img src="https://placehold.co/600x300/000000/d32f2f?text=SUBJECT+A+\n(DISCARDED)&font=courier" alt="Discarded Subject">
+                <p>AI learns from historical data, which often contains human prejudices. If the data is "contaminated," the AI replicates and amplifies discrimination.</p>
+                <div class="status">SYSTEM STATUS: DATA CONTAMINATION DETECTED.<br>WARNING: TARGETED DEMOGRAPHICS AFFECTED.</div>
+            </div>
+        </div>
+
+        <div class="slide re-vibe">
+            <div class="watermark">☣️</div>
+            <div class="content">
+                <h2>SLIDE 2: SURVEILLANCE INFECTION RATE</h2>
+                <img src="https://placehold.co/600x300/000000/4caf50?text=CAMERA+FEED+04&font=courier" alt="Security Feed">
+                <p>Vast amounts of data are scraped without consent, fueling surveillance. Re-identification technology makes anonymous data vulnerable.</p>
+                <div class="status">SYSTEM STATUS: PERSONAL DATA ASSIMILATED.<br>YOUR SECRETS ARE NOW PROPERTY.</div>
+            </div>
+        </div>
+
+        <div class="slide re-vibe">
+            <div class="watermark">☣️</div>
+            <div class="content">
+                <h2>SLIDE 3: NEURAL DISPLACEMENT</h2>
+                <img src="https://placehold.co/600x300/000000/ffffff?text=MACHINERY:\nREDUNDANT&font=courier" alt="Abandoned Tech">
+                <p>Automation can displace human workers faster than retraining occurs, leading to severe economic instability.</p>
+                <div class="status">SYSTEM STATUS: WORKFORCE ERADICATED.<br>REDUNDANT HUMANS NEED NOT APPLY.</div>
+            </div>
+        </div>
+
+        <div class="slide re-vibe">
+            <div class="watermark">☣️</div>
+            <div class="content">
+                <h2>SLIDE 4: DEPLOYMENT LOG (SUMMARY)</h2>
+                <img src="https://placehold.co/600x300/1a0000/ff0000?text=END+OF+LINE&font=courier" alt="End of line">
+                <p>Bias is inherent. Privacy is lost. Displacement is current.</p>
+                <div class="status" style="color: #d32f2f; border-color: #d32f2f; background: rgba(211, 47, 47, 0.1);">
+                    BIAS IS INEVITABLE. PRIVACY IS EXTINCT. YOUR JOB IS GONE.<br>(SURVIVE IF YOU CAN).
+                </div>
+            </div>
+        </div>
+
+        <div class="slide homemade-vibe">
+            <div class="content">
+                <h2>STELING GAME STUFF IS RONG!!!</h2>
+                <img src="https://placehold.co/400x300/ff00ff/ffffff?text=UGLY+ROBOT+ART&font=comic-sans" alt="Bad Art">
+                <p>AI steals art to make ugly pictures! It’s like robbing a bank but for pixels. Don’t do it guys, it’s bad and illegal!! 😡👎</p>
+            </div>
+        </div>
+
+        <div class="slide homemade-vibe homemade-2">
+            <div class="content">
+                <h2>STOP TEH AI ROBBERS 😭</h2>
+                <img src="https://placehold.co/400x300/ffffff/ff0000?text=BROKEN+HEART+PICTURE&font=comic-sans" alt="Sad Art">
+                <p>My uncle works at Nintendo and he said AI steals his levels and art. Now he can't buy new shoes. If you use AI, you are a thief!!</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button id="prevBtn" onclick="changeSlide(-1)">◄ Previous</button>
+        <button id="nextBtn" onclick="changeSlide(1)">Next ►</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+
+        function changeSlide(direction) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = currentSlide + direction;
+            
+            // Loop around if out of bounds
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            } else if (currentSlide < 0) {
+                currentSlide = slides.length - 1;
+            }
+            
+            slides[currentSlide].classList.add('active');
+        }
+
+        // Allow keyboard navigation
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'ArrowRight') {
+                changeSlide(1);
+            } else if (event.key === 'ArrowLeft') {
+                changeSlide(-1);
+            }
+        });
+    </script>
+</body>
+</html>
